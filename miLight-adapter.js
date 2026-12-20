@@ -155,7 +155,7 @@ class miLightProperty extends Property {
       const oldValue = this.value;
       this.setCachedValue(value);
       const hasChanged = (oldValue !== this.value);
-      if (hasChanged) {
+      if (hasChanged || this.name == 'level') {
         this.device.notifyPropertyChanged(this, oldValue);
       }
       resolve(this.value);
