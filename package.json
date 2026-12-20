@@ -1,7 +1,7 @@
 {
   "name": "miLight-adapter",
   "display_name": "miLight",
-  "version": "0.0.7",
+  "version": "0.0.8",
   "description": "miLight adapter add-on for WebThings Gateway",
   "author": "atirage",
   "main": "index.js",
